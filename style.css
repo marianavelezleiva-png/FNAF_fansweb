@@ -1,0 +1,79 @@
+/* === Estilos generales === */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0a0a0a;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* === Encabezado === */
+header {
+  background: linear-gradient(90deg, #5988FF, #FD98FB, #D6FF6B);
+  padding: 25px;
+  box-shadow: 0 0 30px #FD98FB;
+}
+
+h1 {
+  color: #fff;
+  font-size: 2.5em;
+  text-shadow: 0 0 15px #FD98FB;
+  animation: neonPulse 3s infinite alternate;
+}
+
+/* === Secciones === */
+section {
+  margin: 30px auto;
+  max-width: 850px;
+  padding: 25px;
+  border-radius: 15px;
+  background-color: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 0 15px rgba(253, 152, 251, 0.3);
+}
+
+/* === Animatrónicos === */
+.animatronic {
+  margin: 25px 0;
+  padding: 15px;
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.animatronic:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #FD98FB;
+}
+
+/* Colores personalizados por personaje */
+.freddy { border-left: 5px solid #FD98FB; }
+.bonnie { border-left: 5px solid #5988FF; }
+.chica { border-left: 5px solid #D6FF6B; }
+.foxy  { border-left: 5px solid #ff6b6b; }
+
+/* === Advertencia === */
+.warning {
+  background-color: rgba(255, 0, 0, 0.1);
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
+  animation: flicker 2s infinite;
+}
+
+/* === Pie de página === */
+footer {
+  margin-top: 50px;
+  padding: 15px;
+  font-size: 0.9em;
+  background-color: #111;
+  color: #aaa;
+}
+
+/* === Animaciones === */
+@keyframes neonPulse {
+  0% { text-shadow: 0 0 10px #FD98FB, 0 0 20px #5988FF; }
+  100% { text-shadow: 0 0 25px #FD98FB, 0 0 35px #D6FF6B; }
+}
+
+@keyframes flicker {
+  0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% { opacity: 1; }
+  20%, 24%, 55% { opacity: 0.4; }
+}
